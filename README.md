@@ -6,7 +6,7 @@
 
 ## 双仓地址
 
-- GitHub: _待发布后填写_
+- GitHub: https://github.com/jimmywu1177/role-distill
 - Gitee: _待发布后填写_
 
 ## 5 分钟上手
